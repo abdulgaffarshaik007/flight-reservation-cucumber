@@ -1,0 +1,14 @@
+<suite name="Flight Reservation Test Suite">
+	<test name="New User Reg Test">
+		<classes>
+			<class name="testrunners.UserRegTest"></class>
+		</classes>
+	</test>
+	
+	<test name="Login Test">
+		<classes>
+			<class name="testrunners.LoginTest"></class>
+		</classes>
+	</test>
+
+</suite>
